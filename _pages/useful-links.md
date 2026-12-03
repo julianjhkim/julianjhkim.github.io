@@ -22,6 +22,8 @@ This page is a collection of materials that have helped me. I highly recommend t
 * [Naturalistic-Data](https://naturalistic-data.org/content/intro.html)
 * [BrainIAK](https://brainiak.org/tutorials/)
 
+## MRI
+* [MRI Questions](https://mriquestions.com/index.html) - It also has awesome contents about fmri.
 
 ## List of resources for fMRI
 * [OHBM 2019](https://github.com/ohbm/hackathon2019/blob/master/Tutorial_Resources.md#containers)
